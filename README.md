@@ -1,7 +1,7 @@
 # PCA-EXP-5-MATRIX-MULTIPLICATION-USING-CUDA-AY-25-26
 
-<h3>ENTER YOUR NAME : Sadhana Shree B</h3>
-<h3>ENTER YOUR REGISTER NO. : 212223230177</h3>
+<h3>ENTER YOUR NAME : Jwalamukhi S</h3>
+<h3>ENTER YOUR REGISTER NO. : 212223040079</h3>
 <h3>EX. NO : 05</h3>
 <h3>DATE : </h3>
 
@@ -36,8 +36,8 @@ Google Colab with NVCC Compiler
     
 ## PROGRAM:
 ```
-Developed By : Sadhana Shree B
-Register No. : 212223230177
+Developed By : Jwalamukhi S
+Register No. : 212223040079
 ```
 ```
 !pip install git+https://github.com/andreinechaev/nvcc4jupyter.git
